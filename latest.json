@@ -2,6 +2,26 @@
  "glasso_updates": 1,
  "channels": {
   "stable": {
+   "version": "0.1.3",
+   "date": "2026-11-29",
+   "notes": [
+    [
+     "лучше",
+     "установщик сразу говорит, если в выбранную папку нельзя писать без прав администратора (например, Program Files)"
+    ],
+    [
+     "лучше",
+     "проверка автообновления"
+    ]
+   ],
+   "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.3/Glasso_0.1.3_x64-setup.exe",
+   "size": 23843241,
+   "sha256": "a6451cf968d8ee53add16409ed146a794a9e182f9cd89ee9501823fcf9143856",
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBUBHe7rjHDLAUf8dabej8WdM3q1YPKVKrilOryejyzRtlfCGV4ZLb/vyTlKcOqOINID8PvjdImlvQ7DNsxnd4gU=\ntrusted comment: timestamp:1795930520\tfile:Glasso_0.1.3_x64-setup.exe\tversion:0.1.3\nVhq67hs6TYwtYnmVDvtV3Y2j1WUNThq22FTsKqCW1qfz63a8OS5udNTLrb7EEZhcx2SbxW2aKO4ESh7xe/E5CQ==\n"
+  }
+ },
+ "history": [
+  {
    "version": "0.1.2",
    "date": "2026-11-29",
    "notes": [
@@ -25,8 +45,8 @@
    "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.2/Glasso_0.1.2_x64-setup.exe",
    "size": 23836266,
    "sha256": "3fb56dcd2316452cf716ec0e2d22256d6ae424d91cd8df5bf783faec4f2b347e",
-   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBeA9+hSX8QxhuqYGN/Lv9RxjubcEVafPi3VhPWFuonTpD3t5Yj2P7vEKJOHkwEv0Nyhb5wfWy+SpPdCtf44gxws=\ntrusted comment: timestamp:1795929156\tfile:Glasso_0.1.2_x64-setup.exe\tversion:0.1.2\nDzpPuz/rVpmzXLSniX+KSvh9XO6kyuMnbdxL3fYipY0XFf7JL59fQlpGAVguLyBsmzMM+4TUEw+Cxz9c3rYRAA==\n"
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBeA9+hSX8QxhuqYGN/Lv9RxjubcEVafPi3VhPWFuonTpD3t5Yj2P7vEKJOHkwEv0Nyhb5wfWy+SpPdCtf44gxws=\ntrusted comment: timestamp:1795929156\tfile:Glasso_0.1.2_x64-setup.exe\tversion:0.1.2\nDzpPuz/rVpmzXLSniX+KSvh9XO6kyuMnbdxL3fYipY0XFf7JL59fQlpGAVguLyBsmzMM+4TUEw+Cxz9c3rYRAA==\n",
+   "channel": "stable"
   }
- },
- "history": []
+ ]
 }
