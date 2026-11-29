@@ -1,0 +1,32 @@
+{
+ "glasso_updates": 1,
+ "channels": {
+  "stable": {
+   "version": "0.1.1",
+   "date": "2026-11-29",
+   "notes": [
+    [
+     "новое",
+     "Glasso обновляется сам — с GitHub, при выходе или при следующем запуске"
+    ],
+    [
+     "новое",
+     "плашка «Glasso … готов к установке» над всеми страницами"
+    ],
+    [
+     "лучше",
+     "«Трафик» при съёмке браузера говорит о компьютере, а не о телефоне"
+    ],
+    [
+     "лучше",
+     "«Пауза» и «Очистить» в своих цветах"
+    ]
+   ],
+   "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.1/Glasso_0.1.1_x64-setup.exe",
+   "size": 23860799,
+   "sha256": "c056e5220ce2b580d834aa0c04037785b886921feefdeb8cd125ccb9c1fd9bfd",
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBfHeaD/OteeUhLOEyq9A3LH+DDvL2X0GDui/nN1fEJaGrmYZhe89vo10LDoX3Xu2tqwh1LGGWfYBFcPNltf/Ngk=\ntrusted comment: timestamp:1795928309\tfile:Glasso_0.1.1_x64-setup.exe\tversion:0.1.1\nYbP/HYqSBtfWC7xczMxnU4rIwmjRRzduGg8IvT+i9qTx1cvyKUVn/z9AxWrNNF+fl63w4/iFQUkB+CTivOt3CQ==\n"
+  }
+ },
+ "history": []
+}
