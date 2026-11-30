@@ -2,6 +2,26 @@
  "glasso_updates": 1,
  "channels": {
   "stable": {
+   "version": "0.1.7",
+   "date": "2026-11-30",
+   "notes": [
+    [
+     "лучше",
+     "английский интерфейс — ещё 341 строка: подключение телефона по QR и Wi‑Fi, «Устройства», «Перехват», эмуляторы, установщик"
+    ],
+    [
+     "новое",
+     "компаньон 0.5.1 — после обновления сообщает на телефоне, какая версия встала; обновляется сам по связи с Glasso"
+    ]
+   ],
+   "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.7/Glasso_0.1.7_x64-setup.exe",
+   "size": 24030955,
+   "sha256": "9b15951cd74c12b60ed6d5e08d2ba2ea9e5602118ec0a5f036b245066b388c35",
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBR1O4iYaDGRYWXE+qi4Oy40O/S9peelkMxJTtKp/z3uDfRKPHsWedPQBy63fMMNOWlCGwqGI0H/BiT/wRqzrkQo=\ntrusted comment: timestamp:1796077285\tfile:Glasso_0.1.7_x64-setup.exe\tversion:0.1.7\nilK6IzVK8so4xiOuLkHExcSxdwaILFde23mPvIlSmKNjVlOfFnIS2pdM83mlfGLbGjCgxL7KYZdG9wt7g2GTBQ==\n"
+  }
+ },
+ "history": [
+  {
    "version": "0.1.6",
    "date": "2026-11-30",
    "notes": [
@@ -21,10 +41,9 @@
    "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.6/Glasso_0.1.6_x64-setup.exe",
    "size": 24005845,
    "sha256": "53affd455600cf9801b1b95c663f968ca1f9db9bcff1cd10140fade86c38743d",
-   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBR5vgM6eeGYCRqBXvFx7MCYBV+XTHw68ft432TLrEoz61M744ef8RCOqPhKv0LiI4hNgj6bD3EuYxzWcFDxvHQA=\ntrusted comment: timestamp:1796074394\tfile:Glasso_0.1.6_x64-setup.exe\tversion:0.1.6\npg2uULQxMB4enk76M4Mg2MUvsxZy+jlUqrJEzCn75lgjBBVVaIF/9qkiSYuEYqlz9RjFDNXiFdQp0vbw7Sa2Ag==\n"
-  }
- },
- "history": [
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBR5vgM6eeGYCRqBXvFx7MCYBV+XTHw68ft432TLrEoz61M744ef8RCOqPhKv0LiI4hNgj6bD3EuYxzWcFDxvHQA=\ntrusted comment: timestamp:1796074394\tfile:Glasso_0.1.6_x64-setup.exe\tversion:0.1.6\npg2uULQxMB4enk76M4Mg2MUvsxZy+jlUqrJEzCn75lgjBBVVaIF/9qkiSYuEYqlz9RjFDNXiFdQp0vbw7Sa2Ag==\n",
+   "channel": "stable"
+  },
   {
    "version": "0.1.5",
    "date": "2026-11-30",
