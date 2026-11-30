@@ -2,6 +2,30 @@
  "glasso_updates": 1,
  "channels": {
   "stable": {
+   "version": "0.1.5",
+   "date": "2026-11-30",
+   "notes": [
+    [
+     "лучше",
+     "новая версия видна сразу, когда вы открываете окно (и проверяется каждый час)"
+    ],
+    [
+     "исправлено",
+     "плашки «новое / лучше» в «Что нового» больше не плывут"
+    ],
+    [
+     "лучше",
+     "текст интерфейса не выделяется — выделяются только данные (запросы, адреса, ключи, логи)"
+    ]
+   ],
+   "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.5/Glasso_0.1.5_x64-setup.exe",
+   "size": 23922185,
+   "sha256": "28935e3026ca7c3511afe0ce280791af5714a34415b825e26b679de5bbb38f5e",
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBeEeyBgX7Rfl+7Th7vjmc/rsi1TdsUXgPx7EN+zqMpWrVVmRkb1/+q/ToWsYj+VUrdTUjjoK5y/HLJF4dKlDhQw=\ntrusted comment: timestamp:1796068673\tfile:Glasso_0.1.5_x64-setup.exe\tversion:0.1.5\nbEnRcjqK/U049wkxC1qxcrKARYkVV1oJSwouVSvEqt/C+3ziG/32ZBvCPuW+GesNIvcNntssCi/q0fQKHKz8Bw==\n"
+  }
+ },
+ "history": [
+  {
    "version": "0.1.4",
    "date": "2026-11-30",
    "notes": [
@@ -21,10 +45,9 @@
    "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.4/Glasso_0.1.4_x64-setup.exe",
    "size": 23951086,
    "sha256": "bc240f1c5c5b5ac198385e7fdca693a9e2b8b43ad3c2e9ef2973cd7c8cf1cd8c",
-   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBS69NjVrxNxUpu8itFsrumeAtqyPAh8E8YU/5d68p4fVXUBxB/OLgSjKrrF8gOHBKgQBKC0Ys4FS7zpkVUcZ+w8=\ntrusted comment: timestamp:1796066735\tfile:Glasso_0.1.4_x64-setup.exe\tversion:0.1.4\nv7WKD/iy+vXtkJfjVTnkaahibmNl1/Su9rZSEO4SyvChgUnArjTdP2UIy7V+9qYSsewEzU+4Cz6FKeg0NbL/CQ==\n"
-  }
- },
- "history": [
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBS69NjVrxNxUpu8itFsrumeAtqyPAh8E8YU/5d68p4fVXUBxB/OLgSjKrrF8gOHBKgQBKC0Ys4FS7zpkVUcZ+w8=\ntrusted comment: timestamp:1796066735\tfile:Glasso_0.1.4_x64-setup.exe\tversion:0.1.4\nv7WKD/iy+vXtkJfjVTnkaahibmNl1/Su9rZSEO4SyvChgUnArjTdP2UIy7V+9qYSsewEzU+4Cz6FKeg0NbL/CQ==\n",
+   "channel": "stable"
+  },
   {
    "version": "0.1.3",
    "date": "2026-11-29",
