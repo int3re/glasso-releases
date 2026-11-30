@@ -2,6 +2,30 @@
  "glasso_updates": 1,
  "channels": {
   "stable": {
+   "version": "0.1.6",
+   "date": "2026-11-30",
+   "notes": [
+    [
+     "новое",
+     "свой установщик Glasso-Setup — одно окно в стиле Glasso, папка и ярлыки в «Параметрах», настоящий ход установки"
+    ],
+    [
+     "новое",
+     "«Что нового» после обновления — окно со слайдами вместо короткого уведомления"
+    ],
+    [
+     "лучше",
+     "Glasso-Setup обновляет установленный Glasso — настройки, сессии и сопряжение с телефоном остаются"
+    ]
+   ],
+   "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.6/Glasso_0.1.6_x64-setup.exe",
+   "size": 24005845,
+   "sha256": "53affd455600cf9801b1b95c663f968ca1f9db9bcff1cd10140fade86c38743d",
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBR5vgM6eeGYCRqBXvFx7MCYBV+XTHw68ft432TLrEoz61M744ef8RCOqPhKv0LiI4hNgj6bD3EuYxzWcFDxvHQA=\ntrusted comment: timestamp:1796074394\tfile:Glasso_0.1.6_x64-setup.exe\tversion:0.1.6\npg2uULQxMB4enk76M4Mg2MUvsxZy+jlUqrJEzCn75lgjBBVVaIF/9qkiSYuEYqlz9RjFDNXiFdQp0vbw7Sa2Ag==\n"
+  }
+ },
+ "history": [
+  {
    "version": "0.1.5",
    "date": "2026-11-30",
    "notes": [
@@ -21,10 +45,9 @@
    "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.5/Glasso_0.1.5_x64-setup.exe",
    "size": 23922185,
    "sha256": "28935e3026ca7c3511afe0ce280791af5714a34415b825e26b679de5bbb38f5e",
-   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBeEeyBgX7Rfl+7Th7vjmc/rsi1TdsUXgPx7EN+zqMpWrVVmRkb1/+q/ToWsYj+VUrdTUjjoK5y/HLJF4dKlDhQw=\ntrusted comment: timestamp:1796068673\tfile:Glasso_0.1.5_x64-setup.exe\tversion:0.1.5\nbEnRcjqK/U049wkxC1qxcrKARYkVV1oJSwouVSvEqt/C+3ziG/32ZBvCPuW+GesNIvcNntssCi/q0fQKHKz8Bw==\n"
-  }
- },
- "history": [
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBeEeyBgX7Rfl+7Th7vjmc/rsi1TdsUXgPx7EN+zqMpWrVVmRkb1/+q/ToWsYj+VUrdTUjjoK5y/HLJF4dKlDhQw=\ntrusted comment: timestamp:1796068673\tfile:Glasso_0.1.5_x64-setup.exe\tversion:0.1.5\nbEnRcjqK/U049wkxC1qxcrKARYkVV1oJSwouVSvEqt/C+3ziG/32ZBvCPuW+GesNIvcNntssCi/q0fQKHKz8Bw==\n",
+   "channel": "stable"
+  },
   {
    "version": "0.1.4",
    "date": "2026-11-30",
