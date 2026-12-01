@@ -2,6 +2,22 @@
  "glasso_updates": 1,
  "channels": {
   "stable": {
+   "version": "0.1.9",
+   "date": "2026-12-01",
+   "notes": [
+    [
+     "лучше",
+     "готовое обновление предлагается окном по центру, а ставится в том же окне, что и первая установка — видно, что происходит, и новая версия открывается сама"
+    ]
+   ],
+   "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.9/Glasso_0.1.9_x64-setup.exe",
+   "size": 24041431,
+   "sha256": "d912b1539a143dc5039dd8e9d85abcd223d36cf45ac401100fc9e965d6af894f",
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBcbzxE81OBICq35fSue+4i6HGupOWWXybyQaryxTJj79bBVpennh6MyB7NPuurBhAvznKbmZkOxdL4lDt7KGdws=\ntrusted comment: timestamp:1796143704\tfile:Glasso_0.1.9_x64-setup.exe\tversion:0.1.9\n0soS/kS2DYYANC++AmB8+6pvj/5Q1inYxXtoWxw5zFaHS25BNuFVRiFIvVt3XZN3TTN3ili4OvwHNbb9uF8DBA==\n"
+  }
+ },
+ "history": [
+  {
    "version": "0.1.8",
    "date": "2026-12-01",
    "notes": [
@@ -13,10 +29,9 @@
    "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.8/Glasso_0.1.8_x64-setup.exe",
    "size": 24027790,
    "sha256": "7cd76e2a21f6cb475af83cce4904faea10dfc455c57aa66761095b2b8f98e23a",
-   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBR22tRU7cP2PmN2mPYd5fJwyhsAx5SFAtbS4IXp8BFLcoTYUvuiuVC1eMdSq9gdQd+6KpszK41zv8gUFkUeplww=\ntrusted comment: timestamp:1796089688\tfile:Glasso_0.1.8_x64-setup.exe\tversion:0.1.8\nn7wqGQDBtVaRDw8BiBp96SeRCHh7T1DcBXrhq9t+G2/Sjfac0D9BZxk+J1PSoUmvkLDG0U4VBVVItt7H6CmyDA==\n"
-  }
- },
- "history": [
+   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBR22tRU7cP2PmN2mPYd5fJwyhsAx5SFAtbS4IXp8BFLcoTYUvuiuVC1eMdSq9gdQd+6KpszK41zv8gUFkUeplww=\ntrusted comment: timestamp:1796089688\tfile:Glasso_0.1.8_x64-setup.exe\tversion:0.1.8\nn7wqGQDBtVaRDw8BiBp96SeRCHh7T1DcBXrhq9t+G2/Sjfac0D9BZxk+J1PSoUmvkLDG0U4VBVVItt7H6CmyDA==\n",
+   "channel": "stable"
+  },
   {
    "version": "0.1.7",
    "date": "2026-11-30",
@@ -122,33 +137,6 @@
    "size": 23843241,
    "sha256": "a6451cf968d8ee53add16409ed146a794a9e182f9cd89ee9501823fcf9143856",
    "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBUBHe7rjHDLAUf8dabej8WdM3q1YPKVKrilOryejyzRtlfCGV4ZLb/vyTlKcOqOINID8PvjdImlvQ7DNsxnd4gU=\ntrusted comment: timestamp:1795930520\tfile:Glasso_0.1.3_x64-setup.exe\tversion:0.1.3\nVhq67hs6TYwtYnmVDvtV3Y2j1WUNThq22FTsKqCW1qfz63a8OS5udNTLrb7EEZhcx2SbxW2aKO4ESh7xe/E5CQ==\n",
-   "channel": "stable"
-  },
-  {
-   "version": "0.1.2",
-   "date": "2026-11-29",
-   "notes": [
-    [
-     "новое",
-     "Glasso обновляется сам — с GitHub, при выходе или при следующем запуске"
-    ],
-    [
-     "исправлено",
-     "скачанное обновление не запускалось (ошибка в 0.1.1)"
-    ],
-    [
-     "новое",
-     "плашка «Glasso … готов к установке» над всеми страницами"
-    ],
-    [
-     "лучше",
-     "«Трафик» при съёмке браузера говорит о компьютере, а не о телефоне"
-    ]
-   ],
-   "url": "https://github.com/int3re/glasso-releases/releases/download/v0.1.2/Glasso_0.1.2_x64-setup.exe",
-   "size": 23836266,
-   "sha256": "3fb56dcd2316452cf716ec0e2d22256d6ae424d91cd8df5bf783faec4f2b347e",
-   "minisig": "untrusted comment: signature from Glasso's release key\nRUTbqaKJQYgcBeA9+hSX8QxhuqYGN/Lv9RxjubcEVafPi3VhPWFuonTpD3t5Yj2P7vEKJOHkwEv0Nyhb5wfWy+SpPdCtf44gxws=\ntrusted comment: timestamp:1795929156\tfile:Glasso_0.1.2_x64-setup.exe\tversion:0.1.2\nDzpPuz/rVpmzXLSniX+KSvh9XO6kyuMnbdxL3fYipY0XFf7JL59fQlpGAVguLyBsmzMM+4TUEw+Cxz9c3rYRAA==\n",
    "channel": "stable"
   }
  ]
